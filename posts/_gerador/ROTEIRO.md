@@ -29,6 +29,22 @@ Visual (gerar.py):
   A "nota" só aparece se sobrar espaço embaixo. Funciona melhor em slides do tipo pilha, destaque e codigo com poucos checks.
 - O kicker da capa pode ser pessoal ("// eu demorei pra entender isso") em vez de técnico.
 
+## Postagens pendentes (reposição de dias que falharam)
+Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, antes de criar qualquer post:
+1. Detectar falhas: para cada um dos 7 dias anteriores a hoje (horário de Brasília, a partir de 2026-11-24),
+   se não houver post desse dia em posts/historico.md nem linha dele em posts/pendentes.md, adicione-o em
+   posts/pendentes.md como "pendente", com o tema e o formato daquele dia da semana e
+   "Reposição em" = mesma data + 7 dias.
+2. Repor: se houver linha "pendente" com "Reposição em" = hoje, hoje saem DOIS posts no feed:
+   primeiro o pendente (tema e formato do dia original, mas com assunto DIFERENTE do post normal de hoje),
+   depois o post normal de hoje. Cada um com pasta, legenda e story próprios.
+   Na legenda do pendente, nada de "post atrasado" ou desculpas: é um post normal.
+3. Atualize o status para "feito AAAA-MM-DD <link>" e registre os dois posts em posts/historico.md
+   (o pendente com "(reposição de DD/MM)" no tema). Na mensagem ao Filipe, cite os dois links.
+4. Limites: no máximo 1 reposição por dia (2 posts no feed). Pendente com "Reposição em" já passada há mais
+   de 7 dias vira "descartado" (não acumular).
+5. Se a reposição falhar, deixe "pendente", mude "Reposição em" para a mesma data + 7 dias e avise o Filipe.
+
 ## Análise semanal (só aos domingos, ANTES de criar o post do dia)
 1. Windsor get_data, connector instagram, date_preset last_7d: por post, os campos media_id, timestamp,
    media_type, media_permalink, media_reach, media_views, media_total_like_count, media_total_comments_count,
