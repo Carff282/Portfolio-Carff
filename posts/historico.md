@@ -8,4 +8,4 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-11-25 | IA pra devs: AGENTS.md, o arquivo de instruções pro agente de código (carrossel) | posts/2026-11-25-agents-md/ | https://www.instagram.com/p/DgLT80VjBQ1/ |
 | 2026-11-26 | Carreira: como falar de um projeto seu na entrevista (Reel de teste) | posts/2026-11-26-projeto-na-entrevista/ | https://www.instagram.com/reel/DgNAdW5tsxr/ (publicado às 08:38, apesar do erro registrado) |
 | 2026-11-29 | IA/carreira: como estudar com IA sem ficar dependente dela (carrossel) | posts/2026-11-29-estudar-com-ia/ | https://www.instagram.com/p/DgVnLBdFtMT/ |
-| 2026-11-30 | Arquitetura: idempotência, o webhook que cobrou o cliente duas vezes (carrossel) | posts/2026-11-30-idempotencia/ | pendente |
+| 2026-11-30 | Arquitetura: idempotência, o webhook que cobrou o cliente duas vezes (carrossel) | posts/2026-11-30-idempotencia/ | https://www.instagram.com/p/DgXSlpwCOv6/ |
