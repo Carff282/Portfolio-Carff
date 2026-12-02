@@ -10,6 +10,6 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-11-29 | IA/carreira: como estudar com IA sem ficar dependente dela (carrossel) | posts/2026-11-29-estudar-com-ia/ | https://www.instagram.com/p/DgVnLBdFtMT/ |
 | 2026-11-30 | Arquitetura: idempotência, o webhook que cobrou o cliente duas vezes (carrossel) | posts/2026-11-30-idempotencia/ | https://www.instagram.com/p/DgXSlpwCOv6/ |
 | 2026-12-01 | JS: structuredClone vs JSON.parse(JSON.stringify()), o que o JSON perde ao clonar (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) | posts/2026-12-01-structured-clone/ | https://www.instagram.com/reel/DgaTOuUzNgh/ |
-| 2026-12-02 | IA pra devs: pedir pra IA tentar quebrar o código em vez de "revisar", com prompt pronto pro PR (carrossel) · visual editorial cor 0 · formato 4 | posts/2026-12-02-ia-revisor-chato/ | pendente |
+| 2026-12-02 | IA pra devs: pedir pra IA tentar quebrar o código em vez de "revisar", com prompt pronto pro PR (carrossel) · visual editorial cor 0 · formato 4 | posts/2026-12-02-ia-revisor-chato/ | https://www.instagram.com/p/DgdVihekZRO/ |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
