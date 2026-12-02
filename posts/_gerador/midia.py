@@ -34,27 +34,20 @@ TEMA = {}
 
 
 def detectar_tema(pasta):
-    """Lê a cor do fundo do slide 01 para combinar story/reel com o estilo do post."""
+    """Usa a cor de fundo do slide 01 para o story e o reel combinarem com o visual do post."""
     global BG, TXT, MUTED, GREEN
     px = Image.open(slides(pasta)[0]).convert("RGB").getpixel((20, 700))
-    claro = sum(px) > 450
+    BG = px
+    claro = (0.299 * px[0] + 0.587 * px[1] + 0.114 * px[2]) > 150
     TEMA["claro"] = claro
-    if claro:
-        BG, TXT, MUTED, GREEN = (248, 245, 237), (28, 28, 32), (105, 105, 112), (21, 128, 61)
+    TXT = (20, 20, 22) if claro else (240, 240, 236)
+    MUTED = (90, 90, 95) if claro else (190, 190, 186)
+    GREEN = TXT
 
 
 def fundo():
     im = Image.new("RGB", (W, H), BG)
-    d = ImageDraw.Draw(im)
-    if TEMA.get("claro"):
-        for gy in range(80, H, 46):
-            d.line([0, gy, W, gy], fill=(214, 225, 238), width=2)
-        d.line([46, 0, 46, H], fill=(239, 163, 163), width=2)
-    else:
-        for gx in range(40, W, 40):
-            for gy in range(40, H, 40):
-                d.point((gx, gy), fill=(28, 33, 40))
-    return im, d
+    return im, ImageDraw.Draw(im)
 
 
 def centro(d, y, txt, font, fill):
@@ -67,7 +60,7 @@ def story(pasta):
     capa = Image.open(slides(pasta)[0]).convert("RGB")
     im, d = fundo()
     hand = ImageFont.truetype(HAND, 72)
-    tinta = (29, 78, 216) if TEMA.get("claro") else (250, 204, 21)
+    tinta = TXT
     frase = rng.choice(["saiu post novo!", "post novo no ar", "corre lá no feed", "fiz um post novo"])
     t = Image.new("RGBA", (900, 120), (0, 0, 0, 0))
     td = ImageDraw.Draw(t)
@@ -114,7 +107,7 @@ def reel(pasta, seg=4.0, fade=0.5):
         bw = (W - 2 * x0 - gap * (n - 1)) / n
         for k in range(n):
             x = x0 + k * (bw + gap)
-            d.rounded_rectangle([x, 120, x + bw, 128], radius=4, fill=GREEN if k <= i else (48, 54, 61))
+            d.rounded_rectangle([x, 120, x + bw, 128], radius=4, fill=TXT if k <= i else MUTED)
         centro(d, 170, "@carffcode", ImageFont.truetype(MONOB, 38), TXT)
         fp = os.path.join(tmp, f"f{i:02d}.png")
         im.save(fp)

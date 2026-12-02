@@ -20,14 +20,18 @@ Legenda:
 - De 3 a 5 hashtags no final (não 10), sempre incluindo #CodeYourFuture.
 - Varie o tamanho e o formato de um dia para o outro.
 
-Visual (gerar.py):
-- Alterne o "estilo" do JSON: em dias pares do mês "caderno", em dias ímpares "escuro".
-- Use os toques à mão em 2 a 4 slides por post (não em todos):
-  - "marcar": marca-texto numa palavra-chave do título;
-  - "nota": anotação à mão no espaço livre, curta e pessoal ("isso cai em entrevista", "eu errei isso por anos");
-  - "circular": círculo à mão no item mais importante.
-  A "nota" só aparece se sobrar espaço embaixo. Funciona melhor em slides do tipo pilha, destaque e codigo com poucos checks.
-- O kicker da capa pode ser pessoal ("// eu demorei pra entender isso") em vez de técnico.
+Visual (gerar.py v3) — o feed NÃO pode ter cara de template:
+- Cada post usa UM "visual" e UMA paleta ("cor": 0 a 4). Visuais: poster (cor chapada + letra gigante),
+  editorial (papel creme + serifa, cara de revista), terminal (preto + 1 cor neon, tudo monoespaçado),
+  caderno (folha pautada + marca-texto), cartao (cartão de post de opinião) e codigo (janela de código
+  sobre fundo colorido).
+- PROIBIDO repetir o mesmo visual dos 2 posts anteriores, ou a mesma cor dos 4 anteriores
+  (veja a coluna "Visual" do historico.md). Ao longo da semana, o feed tem que alternar claro e escuro.
+- Visual que combina com o formato: opinião/frase → cartao ou poster; história de bug → editorial ou terminal;
+  snippet → codigo ou terminal; lista pra salvar → poster, caderno ou editorial. São sugestões, não regra fixa.
+- UMA cor de destaque por post: use **palavra** só em 1 ou 2 palavras por slide. Nada de colorir tudo.
+- "nota" (anotação à mão) no máximo em 1 slide por post, e só quando soar natural.
+- Nada de capa com 3 etiquetas embaixo do título, nem de slides em caixinhas coloridas: isso é cara de IA.
 
 ## Postagens pendentes (reposição de dias que falharam)
 Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, antes de criar qualquer post:
@@ -96,13 +100,27 @@ Nunca repita um tema que já esteja em posts/historico.md. Prefira temas especí
 Gere junto com os slides, ANTES do commit: `python3 posts/_gerador/midia.py story <pasta>` → <pasta>/story.jpg.
 Publique com create_story (image_url) logo depois do post do feed. Story não tem legenda.
 
+## Formatos de conteúdo (varie — nunca o mesmo formato 2 posts seguidos)
+O tema vem do rodízio do dia; o FORMATO você escolhe desta lista, olhando o historico.md:
+1. Opinião forte: 1 a 3 slides "frase"/"cartao". Ex.: "Seu portfólio não precisa de 10 projetos."
+2. História de bug: o que aconteceu → por que → o que mudei (4 a 6 slides). Primeira pessoa, com detalhe real.
+3. Antes × depois: 1 código ruim e 1 bom, curto (tipo antes_depois), mais 1 slide explicando o porquê.
+4. Lista pra salvar: checklist ou lista curta (3 a 5 itens), fechando com algo útil de verdade.
+5. Um número: abre com um dado ou número forte (tipo numero), explica em 2 ou 3 slides.
+6. Isso × aquilo: comparação de duas abordagens (tipo comparacao), com a sua opinião no fim.
+7. Snippet: 1 trecho de código útil explicado (tipo codigo), máximo 3 slides.
+8. Bastidor: o que você está construindo ou estudando nesta semana, com um aprendizado real.
+- Tamanho também varia: posts de 1, 3, 5 ou 7 slides. Nem todo post precisa de 7.
+- Em dia de carrossel, 1 vez por semana pode ser POST DE IMAGEM ÚNICA (1 slide forte, formato 1 ou 5):
+  publique com create_image_post (image_url do 01.jpg + caption) em vez de create_carousel_post.
+- Nem todo post termina com "salva pra depois". Às vezes termina com uma pergunta, às vezes só termina.
+
 ## Slides
-Gere com `python3 posts/_gerador/gerar.py conteudo.json posts/AAAA-MM-DD-slug/ /tmp/preview.jpg`, de 6 a 8 slides (5 a 7 no Reel).
-- Slide 1: tipo "capa".
-- Miolo: misture os tipos colunas, pilha, codigo, grade e destaque. Use "passo": N e kicker "NN · TÍTULO" quando fizer sentido.
-- Último slide: tipo "fechamento", com resumo e um CTA escrito de um jeito pessoal.
-- Textos curtos. Código com no máximo ~10 linhas e ~45 caracteres por linha.
-- Antes de publicar, abra a prévia e confira se nada está cortado ou sobreposto, e se a anotação à mão apareceu onde devia.
+Gere com `python3 posts/_gerador/gerar.py conteudo.json posts/AAAA-MM-DD-slug/ /tmp/preview.jpg`
+(os tipos de slide e o formato do JSON estão documentados no topo de gerar.py).
+- Textos curtos: 1 slide = 1 ideia. Código com no máximo ~10 linhas e ~45 caracteres por linha.
+- Antes de publicar, abra a prévia e confira se nada está cortado, apertado ou sobreposto.
+- No historico.md, a coluna Tema termina com "· visual <nome> cor <n> · formato <n>", pra próxima execução variar.
 
 ## Publicação
 1. Commit da pasta do post (slides + story.jpg + reel.mp4 quando houver) + linha nova em posts/historico.md, push em main.
