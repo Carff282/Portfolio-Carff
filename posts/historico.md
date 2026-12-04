@@ -12,5 +12,7 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-12-01 | JS: structuredClone vs JSON.parse(JSON.stringify()), o que o JSON perde ao clonar (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) | posts/2026-12-01-structured-clone/ | https://www.instagram.com/reel/DgaTOuUzNgh/ |
 | 2026-12-02 | IA pra devs: pedir pra IA tentar quebrar o código em vez de "revisar", com prompt pronto pro PR (carrossel) · visual editorial cor 0 · formato 4 | posts/2026-12-02-ia-revisor-chato/ | https://www.instagram.com/p/DgdVihekZRO/ |
 | 2026-12-03 | Carreira: README do projeto do portfólio, antes e depois e o que vai no topo (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual terminal cor 2 · formato 3 | posts/2026-12-03-readme-portfolio/ | https://www.instagram.com/reel/DgfApveCUSG/ |
+| 2026-12-04 | Boas práticas (reposição de 27/11): git bisect, achar o commit que quebrou o frete entre 40 (carrossel) · visual caderno cor 1 · formato 2 | posts/2026-12-04-git-bisect/ | pendente |
+| 2026-12-04 | Boas práticas: teste que você nunca viu falhar não prova nada, expect num .then sem return (carrossel) · visual cartao cor 4 · formato 1 | posts/2026-12-04-teste-que-nunca-falhou/ | pendente |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
