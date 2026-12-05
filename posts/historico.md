@@ -14,7 +14,7 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-12-03 | Carreira: README do projeto do portfólio, antes e depois e o que vai no topo (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual terminal cor 2 · formato 3 | posts/2026-12-03-readme-portfolio/ | https://www.instagram.com/reel/DgfApveCUSG/ |
 | 2026-12-04 | Boas práticas (reposição de 27/11): git bisect, achar o commit que quebrou o frete entre 40 (carrossel) · visual caderno cor 1 · formato 2 | posts/2026-12-04-git-bisect/ | https://www.instagram.com/p/Dgi1BL3AhbX/ |
 | 2026-12-04 | Boas práticas: teste que você nunca viu falhar não prova nada, expect num .then sem return (carrossel) · visual cartao cor 4 · formato 1 | posts/2026-12-04-teste-que-nunca-falhou/ | https://www.instagram.com/p/Dgi1IEbDgW3/ |
-| 2026-12-05 | JS na prática (reposição de 28/11): fetch sem timeout e AbortSignal.timeout(), TimeoutError (Reel) · visual codigo cor 3 · formato 7 | posts/2026-12-05-fetch-timeout/ | pendente |
-| 2026-12-05 | JS na prática: || vs ?? (e ||= vs ??=), quantidade 0 virando 1 (Reel) · visual editorial cor 0 · formato 3 | posts/2026-12-05-nullish-coalescing/ | pendente |
+| 2026-12-05 | JS na prática (reposição de 28/11): fetch sem timeout e AbortSignal.timeout(), TimeoutError (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual codigo cor 3 · formato 7 | posts/2026-12-05-fetch-timeout/ | https://www.instagram.com/reel/Dgkma_1O3ix/ |
+| 2026-12-05 | JS na prática: || vs ?? (e ||= vs ??=), quantidade 0 virando 1 (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual editorial cor 0 · formato 3 | posts/2026-12-05-nullish-coalescing/ | https://www.instagram.com/reel/Dgkmh_rhQ5c/ |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
