@@ -67,12 +67,13 @@ Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, ante
 A análise semanal (todo domingo) escreve aqui o que funcionou e o que mudar.
 Siga esta seção: ela vale mais que as regras gerais de tema e formato abaixo, menos a REGRA Nº 1.
 
-Análise de 29/11/2026 (só 3 posts medidos, poucos dados: nada aqui é conclusão forte).
-- O Reel de teste de 26/11 (carreira, 08:38) alcançou 181 contas contra 14 a 16 dos carrosséis: uns 12x mais. É ele que traz gente nova. Mantenha os Reels de teste nos dias de Reel e capriche no gancho da capa (frase curta e pessoal, lida em 2 s).
-- Carrosséis só chegaram em quem já segue. Neles, capa com confissão ou opinião forte em vez de título de "guia", pra tentar puxar compartilhamento.
-- Salvamentos só vieram no Reel (2). Feche os posts com algo que dê vontade de salvar (checklist, prompt pronto, resumo em 4 linhas).
-- Horário: manhã (Reel) foi melhor, mas o formato pesa mais que a hora. Sem dados pra mudar horários ainda.
-- Faltaram posts em 27 e 28/11: as reposições de 04/12 e 05/12 continuam valendo.
+Análise de 06/12/2026 (8 posts de 30/11 a 05/12; ainda poucos dados, seguidores 143 → 145).
+- Reels (todos saíram como Reel normal: o Instagram recusa o de teste por poucos seguidores) alcançaram 14 a 90 contas; carrosséis ficaram em 9 a 11, só quem já segue. Reel continua sendo o que traz gente nova.
+- Melhor post: Reel structuredClone × JSON (01/12, 12:28): 90 de alcance. Pegadinha de JS com "isso quebra e você não sabe" na capa funciona. Repita esse tipo de gancho nos dias de Reel.
+- Dois Reels no mesmo dia (05/12) dividiram o alcance (26 e 14). Em dia de reposição, se os dois forem Reel, o pendente sai como carrossel.
+- Zero salvamentos, compartilhamentos e seguidores vindos de post na semana. Nos carrosséis, a capa tem que ser uma frase que alguém marcaria um amigo, não um título de aula.
+- Horário: meio-dia (Reels) melhor que manhã e noite, mas pesa menos que formato. Não mudar horários ainda.
+- Continue tentando o Reel de teste primeiro (quando a conta passar do mínimo de seguidores, ele começa a valer).
 
 ## Rodízio de temas (pelo dia da semana, horário de Brasília)
 - Segunda: arquitetura e design de sistemas

@@ -16,5 +16,6 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-12-04 | Boas práticas: teste que você nunca viu falhar não prova nada, expect num .then sem return (carrossel) · visual cartao cor 4 · formato 1 | posts/2026-12-04-teste-que-nunca-falhou/ | https://www.instagram.com/p/Dgi1IEbDgW3/ |
 | 2026-12-05 | JS na prática (reposição de 28/11): fetch sem timeout e AbortSignal.timeout(), TimeoutError (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual codigo cor 3 · formato 7 | posts/2026-12-05-fetch-timeout/ | https://www.instagram.com/reel/Dgkma_1O3ix/ |
 | 2026-12-05 | JS na prática: || vs ?? (e ||= vs ??=), quantidade 0 virando 1 (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual editorial cor 0 · formato 3 | posts/2026-12-05-nullish-coalescing/ | https://www.instagram.com/reel/Dgkmh_rhQ5c/ |
+| 2026-12-06 | IA/carreira: ler o código das libs no node_modules (package.json, Go to Source Definition, testes, ms/clsx/dequal) (carrossel) · visual poster cor 2 · formato 8 | posts/2026-12-06-ler-node-modules/ | pendente |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
