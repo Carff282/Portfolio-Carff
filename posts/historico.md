@@ -17,6 +17,6 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-12-05 | JS na prática (reposição de 28/11): fetch sem timeout e AbortSignal.timeout(), TimeoutError (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual codigo cor 3 · formato 7 | posts/2026-12-05-fetch-timeout/ | https://www.instagram.com/reel/Dgkma_1O3ix/ |
 | 2026-12-05 | JS na prática: || vs ?? (e ||= vs ??=), quantidade 0 virando 1 (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual editorial cor 0 · formato 3 | posts/2026-12-05-nullish-coalescing/ | https://www.instagram.com/reel/Dgkmh_rhQ5c/ |
 | 2026-12-06 | IA/carreira: ler o código das libs no node_modules (package.json, Go to Source Definition, testes, ms/clsx/dequal) (carrossel) · visual poster cor 2 · formato 8 | posts/2026-12-06-ler-node-modules/ | https://www.instagram.com/p/Dgnoy8nllp-/ |
-| 2026-12-07 | Arquitetura: retry em cascata, 5 camadas × 3 tentativas = 243 chamadas, backoff exponencial com jitter (carrossel) · visual terminal cor 1 · formato 5 | posts/2026-12-07-retry-em-cascata/ | pendente |
+| 2026-12-07 | Arquitetura: retry em cascata, 5 camadas × 3 tentativas = 243 chamadas, backoff exponencial com jitter (carrossel) · visual terminal cor 1 · formato 5 | posts/2026-12-07-retry-em-cascata/ | https://www.instagram.com/p/DgpT0GGjpqY/ |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
