@@ -25,6 +25,8 @@ HAND = "/usr/share/fonts/truetype/google-fonts/ofl/comicrelief/ComicRelief-Bold.
 
 def slides(pasta):
     s = sorted(glob.glob(os.path.join(pasta, "[0-9][0-9].jpg")))
+    if not s and os.path.exists(os.path.join(pasta, "capa.jpg")):
+        s = [os.path.join(pasta, "capa.jpg")]  # Reel animado (video.py): story a partir da capa
     if not s:
         sys.exit(f"Nenhum slide NN.jpg em {pasta}")
     return s

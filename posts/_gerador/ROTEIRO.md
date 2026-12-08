@@ -87,15 +87,20 @@ Análise de 06/12/2026 (8 posts de 30/11 a 05/12; ainda poucos dados, seguidores
 Nunca repita um tema que já esteja em posts/historico.md. Prefira temas específicos e úteis a temas genéricos. O conteúdo técnico tem que estar correto.
 
 ## Formato do feed (alternar)
-- Segunda, quarta, sexta e domingo: CARROSSEL (create_carousel_post com os NN.jpg).
-- Terça, quinta e sábado: REEL. Gere os slides normalmente (5 a 7 slides funcionam melhor) e depois
-  `python3 posts/_gerador/midia.py reel <pasta>` → <pasta>/reel.mp4 (cerca de 4 s por slide, 9:16).
-  Publique como REEL DE TESTE (Trial Reel): create_video_post com video_url = URL do reel.mp4, caption,
-  thumb_offset 0 e trial_params {"graduation_strategy": "SS_PERFORMANCE"} (sem share_to_feed).
-  O Instagram mostra o Reel de teste só para quem ainda NÃO segue o perfil e, se ele for bem, libera
-  automaticamente para os seguidores. É o que traz gente nova. Se a API recusar o trial_params,
-  publique uma única vez como Reel normal (share_to_feed true) e avise isso na mensagem ao Filipe.
-  No reel, o texto de cada slide precisa ser lido em uns 4 s: seja ainda mais curto.
+- Segunda, quarta, sexta e domingo: CARROSSEL (create_carousel_post com os NN.jpg), ou imagem única (ver Formatos).
+- Terça, quinta e sábado: REEL ANIMADO com `python3 posts/_gerador/video.py roteiro_video.json <pasta>`
+  → <pasta>/reel.mp4 + <pasta>/capa.jpg (formato do JSON e tipos de cena no topo de video.py).
+  - Cenas: texto (frases entrando), numero (contador), diagrama (caixas + pacote andando), digitar (código sendo
+    digitado), antes_depois (código ruim → bom). Use de 4 a 7 cenas, 20 a 35 segundos no total.
+  - Varie: nem todo Reel tem código. Opinião = só cenas de texto e numero; snippet = digitar + antes_depois;
+    arquitetura = diagrama. Comece SEMPRE com uma cena de texto curta e forte (gancho lido em 2 s).
+  - Use "legenda" na maioria das cenas (frase curta, pra quem assiste sem som).
+  - Visual e cor seguem as mesmas regras de variedade dos carrosséis (anote no historico.md).
+  - Antes de renderizar o vídeo inteiro, confira 2 ou 3 quadros (scene_html + setT) se a cena for nova ou longa.
+  - Publique como REEL DE TESTE: create_video_post com video_url = URL do reel.mp4, caption, cover_url = URL do
+    capa.jpg e trial_params {"graduation_strategy": "SS_PERFORMANCE"}. Se a API recusar o trial_params,
+    publique uma única vez como Reel normal (share_to_feed true, mesmo cover_url) e avise o Filipe.
+  - O story do dia de Reel sai da capa: `python3 posts/_gerador/midia.py story <pasta>` funciona com o capa.jpg.
 
 ## Stories (todo dia)
 Gere junto com os slides, ANTES do commit: `python3 posts/_gerador/midia.py story <pasta>` → <pasta>/story.jpg.
