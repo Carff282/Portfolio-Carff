@@ -137,7 +137,7 @@ Gere com `python3 posts/_gerador/gerar.py conteudo.json posts/AAAA-MM-DD-slug/ /
 
 ## Publicação
 1. Commit da pasta do post (slides + story.jpg + reel.mp4 quando houver) + linha nova em posts/historico.md, push em main.
-2. Aguardar o GitHub Pages (~2 min). URL: https://carff282.github.io/Portfolio-Carff/<pasta>/<arquivo>
+2. Aguardar o GitHub Pages (~2 min). URL: https://carff282.github.io/Portfolio-Carff/<pasta>/<arquivo>, onde <pasta> inclui o "posts/" (ex.: .../Portfolio-Carff/posts/2026-12-09-slug/01.jpg)
 3. Windsor.ai, conector instagram, conta 17841458125602140: create_carousel_post (image_urls em ordem + caption) ou create_video_post (reel), conforme o dia.
 4. Publicar o story (create_story com a URL do story.jpg).
 5. Pegar o permalink (get_data: media_id, media_permalink, last_3dT) e atualizar a linha do histórico.
