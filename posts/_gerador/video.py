@@ -199,6 +199,11 @@ def narrar(data, out):
     except ImportError:
         print("SEM_NARRACAO: edge-tts não instalado (pip install edge-tts --break-system-packages)")
         return {}
+    # ambientes com proxy corporativo: usa o proxy e o certificado configurados (sem desligar a verificação)
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+    if os.environ.get("SSL_CERT_FILE"):
+        import certifi
+        certifi.where = lambda: os.environ["SSL_CERT_FILE"]
     voz = data.get("voz", "pt-BR-AntonioNeural")
     vel = data.get("velocidade", "+22%")
     res = {}
@@ -206,7 +211,7 @@ def narrar(data, out):
         async def go():
             for i, t in falas.items():
                 f = os.path.join(out, f"_fala{i:02d}.mp3")
-                await edge_tts.Communicate(t, voz, rate=vel).save(f)
+                await edge_tts.Communicate(t, voz, rate=vel, proxy=proxy).save(f)
                 res[i] = (f, dur_audio(f))
         asyncio.run(go())
     except Exception as e:  # serviço fora do ar ou bloqueado
