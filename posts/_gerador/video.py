@@ -19,6 +19,14 @@ JSON:
 - "legenda" (opcional, toda cena): faixa grande embaixo, pra quem assiste sem som.
 - Diagrama: 2 a 5 nós; o último pode ser "pulado" com "atalho": 2 (o pacote volta no nó 2, ex.: cache).
 - Código: até ~12 linhas, ~44 caracteres por linha.
+
+NARRAÇÃO (edge-tts, vozes neurais gratuitas da Microsoft):
+- "fala" (opcional, toda cena): o texto narrado naquela cena. A cena dura o que a fala precisar
+  (no mínimo o "dur"), e o vídeo fica sincronizado com a voz.
+- No topo do JSON: "voz" (padrão "pt-BR-AntonioNeural"; também "pt-BR-FranciscaNeural",
+  "pt-BR-ThalitaMultilingualNeural") e "velocidade" (padrão "+22%").
+- Precisa de internet: `pip install edge-tts --break-system-packages` e acesso ao serviço da Microsoft.
+  Se não houver, o vídeo sai SEM narração (só legendas) e o script avisa "SEM_NARRACAO" na saída.
 """
 import html
 import json
@@ -174,9 +182,46 @@ def scene_html(data, s, css, top, js):
             f"<script>window.SCENE={json.dumps(scene, ensure_ascii=False)};{js}</script></body></html>")
 
 
+def dur_audio(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip())
+
+
+def narrar(data, out):
+    """Gera um MP3 por cena com "fala". Devolve {indice: (arquivo, duração)} ou {} se não der."""
+    falas = {i: s["fala"] for i, s in enumerate(data["cenas"]) if s.get("fala")}
+    if not falas:
+        return {}
+    try:
+        import asyncio
+        import edge_tts
+    except ImportError:
+        print("SEM_NARRACAO: edge-tts não instalado (pip install edge-tts --break-system-packages)")
+        return {}
+    voz = data.get("voz", "pt-BR-AntonioNeural")
+    vel = data.get("velocidade", "+22%")
+    res = {}
+    try:
+        async def go():
+            for i, t in falas.items():
+                f = os.path.join(out, f"_fala{i:02d}.mp3")
+                await edge_tts.Communicate(t, voz, rate=vel).save(f)
+                res[i] = (f, dur_audio(f))
+        asyncio.run(go())
+    except Exception as e:  # serviço fora do ar ou bloqueado
+        print(f"SEM_NARRACAO: {type(e).__name__}: {e}")
+        return {}
+    return res
+
+
 def render(data, out):
     from playwright.sync_api import sync_playwright
     os.makedirs(out, exist_ok=True)
+    falas = narrar(data, out)
+    for i, (f, d) in falas.items():  # a cena acompanha a fala
+        c = data["cenas"][i]
+        c["dur"] = round(max(float(c.get("dur", 4)), d + 0.7), 2)
     css, top, js = page(data)
     parts = []
     with sync_playwright() as pw:
@@ -211,10 +256,26 @@ def render(data, out):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined], check=True)
     total = sum(float(s.get("dur", 4)) for s in data["cenas"])
     reel = os.path.join(out, "reel.mp4")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", joined, "-f", "lavfi", "-t", str(total), "-i", "anullsrc=r=44100:cl=stereo",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", reel], check=True)
-    for p in parts + [lst, joined]:
+    # trilha de áudio: a fala de cada cena (começa 0,25 s depois do corte) ou silêncio, no tempo exato da cena
+    wavs = []
+    for i, s in enumerate(data["cenas"]):
+        w = os.path.join(out, f"_aud{i:02d}.wav")
+        d = str(float(s.get("dur", 4)))
+        if i in falas:
+            cmd = ["ffmpeg", "-loglevel", "error", "-y", "-i", falas[i][0], "-af", "adelay=250|250,apad,loudnorm=I=-14:TP=-1.5",
+                   "-t", d, "-ar", "44100", "-ac", "2", w]
+        else:
+            cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-t", d, "-i", "anullsrc=r=44100:cl=stereo", w]
+        subprocess.run(cmd, check=True)
+        wavs.append(w)
+    alst = os.path.join(out, "_audios.txt")
+    open(alst, "w").write("".join(f"file '{os.path.abspath(w)}'\n" for w in wavs))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", joined, "-f", "concat", "-safe", "0", "-i", alst,
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", str(total),
+                    "-movflags", "+faststart", reel], check=True)
+    for p in parts + [lst, joined, alst] + wavs + [f for f, _ in falas.values()]:
         os.remove(p)
+    print("NARRADO" if falas else "SEM_NARRACAO")
     return reel
 
 

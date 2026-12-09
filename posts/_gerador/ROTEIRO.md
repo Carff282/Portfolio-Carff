@@ -100,6 +100,13 @@ Nunca repita um tema que já esteja em posts/historico.md. Prefira temas especí
   - Publique como REEL DE TESTE: create_video_post com video_url = URL do reel.mp4, caption, cover_url = URL do
     capa.jpg e trial_params {"graduation_strategy": "SS_PERFORMANCE"}. Se a API recusar o trial_params,
     publique uma única vez como Reel normal (share_to_feed true, mesmo cover_url) e avise o Filipe.
+  - NARRAÇÃO (edge-tts): antes de gerar o vídeo, rode `pip install edge-tts --break-system-packages`.
+    Coloque "fala" em todas as cenas e, no topo do JSON, "voz": "pt-BR-AntonioNeural" e "velocidade": "+22%"
+    (alterne às vezes com "pt-BR-ThalitaMultilingualNeural"). A fala é a narração da cena, não a cópia
+    do texto da tela: frases curtas, primeira pessoa, tom de quem conta pra um amigo ("Dois. Dois segundos.").
+    Números e código por extenso como se fala ("quarenta milissegundos", "set timeout").
+    Se o video.py imprimir SEM_NARRACAO (sem internet ou serviço fora do ar), publique mesmo assim,
+    só com legendas, e avise o Filipe na mensagem final.
   - O story do dia de Reel sai da capa: `python3 posts/_gerador/midia.py story <pasta>` funciona com o capa.jpg.
 
 ## Stories (todo dia)
