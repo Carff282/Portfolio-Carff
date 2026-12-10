@@ -20,5 +20,6 @@ Uma linha por post publicado (mais recente embaixo). A tarefa automática lê es
 | 2026-12-07 | Arquitetura: retry em cascata, 5 camadas × 3 tentativas = 243 chamadas, backoff exponencial com jitter (carrossel) · visual terminal cor 1 · formato 5 | posts/2026-12-07-retry-em-cascata/ | https://www.instagram.com/p/DgpT0GGjpqY/ |
 | 2026-12-08 | JS: sort() sem comparador ordena número como texto ([100, 1000, 25, 9]), sort muda o original e toSorted (Reel normal: Instagram recusou o Reel de teste por poucos seguidores) · visual codigo cor 4 · formato 3 | posts/2026-12-08-sort-numeros/ | https://www.instagram.com/reel/DgsUsw-sYzg/ |
 | 2026-12-09 | IA pra devs: IA sugerindo pacote npm que não existe (~20% no estudo de 2024), slopsquatting e npm view antes do install (carrossel) · visual caderno cor 3 · formato 4 | posts/2026-12-09-pacote-que-nao-existe/ | https://www.instagram.com/p/DgvXjQyDsF1/ |
+| 2026-12-10 | Carreira: falar "não sei, mas eu faria assim" na entrevista em vez de chutar resposta (travei 40 s em event loop) (Reel de teste, sem narração) · visual terminal cor 0 · formato 1 | posts/2026-12-10-nao-sei-na-entrevista/ | pendente |
 
 Obs.: até 01/12 todos os posts usaram o visual antigo (escuro/caderno com caixas coloridas). A partir de 02/12, gerar.py v3: anote "· visual <nome> cor <n> · formato <n>" no tema.
