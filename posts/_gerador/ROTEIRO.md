@@ -67,13 +67,14 @@ Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, ante
 A análise semanal (todo domingo) escreve aqui o que funcionou e o que mudar.
 Siga esta seção: ela vale mais que as regras gerais de tema e formato abaixo, menos a REGRA Nº 1.
 
-Análise de 06/12/2026 (8 posts de 30/11 a 05/12; ainda poucos dados, seguidores 143 → 145).
-- Reels (todos saíram como Reel normal: o Instagram recusa o de teste por poucos seguidores) alcançaram 14 a 90 contas; carrosséis ficaram em 9 a 11, só quem já segue. Reel continua sendo o que traz gente nova.
-- Melhor post: Reel structuredClone × JSON (01/12, 12:28): 90 de alcance. Pegadinha de JS com "isso quebra e você não sabe" na capa funciona. Repita esse tipo de gancho nos dias de Reel.
-- Dois Reels no mesmo dia (05/12) dividiram o alcance (26 e 14). Em dia de reposição, se os dois forem Reel, o pendente sai como carrossel.
-- Zero salvamentos, compartilhamentos e seguidores vindos de post na semana. Nos carrosséis, a capa tem que ser uma frase que alguém marcaria um amigo, não um título de aula.
-- Horário: meio-dia (Reels) melhor que manhã e noite, mas pesa menos que formato. Não mudar horários ainda.
-- Continue tentando o Reel de teste primeiro (quando a conta passar do mínimo de seguidores, ele começa a valer).
+Análise de 13/12/2026 (7 posts de 06/12 a 12/12; ainda poucos dados, seguidores 145 → 146).
+- Semana fraca: alcance de 4 a 15 por post, zero salvamentos, compartilhamentos e seguidores vindos de post.
+- Reels perderam a vantagem: 4 a 9 de alcance (na semana anterior, 14 a 90). Os dois sem narração (10/12 e 12/12) ficaram no fundo. Se o video.py der SEM_NARRACAO, rode de novo uma vez antes de publicar sem voz.
+- Melhor post: carrossel bastidor pessoal (node_modules, 06/12, poster, 16:46): 15 de alcance, 31 views. Tom de conversa > tom de aula, nos dois formatos.
+- Capa de Reel desta semana ficou didática. Volte ao gancho de pegadinha do 01/12 ("isso quebra e você não sabe"), com o resultado estranho na tela já no primeiro segundo.
+- Carrosséis claros/coloridos (poster 15, caderno 11) foram melhor que os escuros/sóbrios (terminal 8, editorial noturno 4). Pouco dado, mas prefira fundo claro ou colorido.
+- Horário: tarde e meio-dia na frente; noite (19h55) teve o pior alcance. Não mudar horários: só sugerir ao Filipe.
+- Continue tentando o Reel de teste primeiro.
 
 ## Rodízio de temas (pelo dia da semana, horário de Brasília)
 - Segunda: arquitetura e design de sistemas
