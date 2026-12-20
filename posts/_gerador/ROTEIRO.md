@@ -67,13 +67,13 @@ Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, ante
 A análise semanal (todo domingo) escreve aqui o que funcionou e o que mudar.
 Siga esta seção: ela vale mais que as regras gerais de tema e formato abaixo, menos a REGRA Nº 1.
 
-Análise de 13/12/2026 (7 posts de 06/12 a 12/12; ainda poucos dados, seguidores 145 → 146).
-- Semana fraca: alcance de 4 a 15 por post, zero salvamentos, compartilhamentos e seguidores vindos de post.
-- Reels perderam a vantagem: 4 a 9 de alcance (na semana anterior, 14 a 90). Os dois sem narração (10/12 e 12/12) ficaram no fundo. Se o video.py der SEM_NARRACAO, rode de novo uma vez antes de publicar sem voz.
-- Melhor post: carrossel bastidor pessoal (node_modules, 06/12, poster, 16:46): 15 de alcance, 31 views. Tom de conversa > tom de aula, nos dois formatos.
-- Capa de Reel desta semana ficou didática. Volte ao gancho de pegadinha do 01/12 ("isso quebra e você não sabe"), com o resultado estranho na tela já no primeiro segundo.
-- Carrosséis claros/coloridos (poster 15, caderno 11) foram melhor que os escuros/sóbrios (terminal 8, editorial noturno 4). Pouco dado, mas prefira fundo claro ou colorido.
-- Horário: tarde e meio-dia na frente; noite (19h55) teve o pior alcance. Não mudar horários: só sugerir ao Filipe.
+Análise de 20/12/2026 (só 4 posts, de 13/12 a 16/12; 17, 18 e 19/12 não saíram. Poucos dados, seguidores 146 → 146).
+- Alcance de 6 a 14 por post, ainda zero salvamentos, compartilhamentos e seguidores vindos de post.
+- Melhor post: carrossel "IA testou o bug" (16/12, visual codigo, 16:45): 14 de alcance, 31 views. Situação concreta que o dev reconhece > opinião genérica (quadradinho verde, 7).
+- Pior: último ingresso (14/12, poster, 08:21), 6 de alcance. Fundo claro ou colorido não garantiu nada (poster 6, caderno 7): alterne os visuais e cuide mais do gancho.
+- Reel da data um dia antes (15/12) fez 8 de alcance e 21 views, o melhor Reel desde 06/12. O gancho de pegadinha com resultado estranho ajudou: mantenha.
+- Horário, nas duas últimas semanas: posts perto das 16:45 têm média de 12 de alcance; manhã, meio-dia e noite ficam perto de 7. Não mudar horários: só sugerir ao Filipe.
+- Se o video.py der SEM_NARRACAO, rode de novo uma vez antes de publicar sem voz.
 - Continue tentando o Reel de teste primeiro.
 
 ## Rodízio de temas (pelo dia da semana, horário de Brasília)
