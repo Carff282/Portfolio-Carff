@@ -67,14 +67,15 @@ Faça isto em TODA execução, logo depois de ler o ROTEIRO e o histórico, ante
 A análise semanal (todo domingo) escreve aqui o que funcionou e o que mudar.
 Siga esta seção: ela vale mais que as regras gerais de tema e formato abaixo, menos a REGRA Nº 1.
 
-Análise de 20/12/2026 (só 4 posts, de 13/12 a 16/12; 17, 18 e 19/12 não saíram. Poucos dados, seguidores 146 → 146).
-- Alcance de 6 a 14 por post, ainda zero salvamentos, compartilhamentos e seguidores vindos de post.
-- Melhor post: carrossel "IA testou o bug" (16/12, visual codigo, 16:45): 14 de alcance, 31 views. Situação concreta que o dev reconhece > opinião genérica (quadradinho verde, 7).
-- Pior: último ingresso (14/12, poster, 08:21), 6 de alcance. Fundo claro ou colorido não garantiu nada (poster 6, caderno 7): alterne os visuais e cuide mais do gancho.
-- Reel da data um dia antes (15/12) fez 8 de alcance e 21 views, o Reel com mais views desde 06/12 (os outros ficaram em 11 ou 12). O gancho de pegadinha com resultado estranho ajudou: mantenha.
-- Horário, nas duas últimas semanas: posts perto das 16:45 têm média de 12 de alcance; manhã, meio-dia e noite ficam perto de 7. Não mudar horários: só sugerir ao Filipe.
-- Se o video.py der SEM_NARRACAO, rode de novo uma vez antes de publicar sem voz.
-- Continue tentando o Reel de teste primeiro.
+Análise de 27/12/2026 (10 posts de 20/12 a 26/12, seguidores 146 → 145. Ainda poucos dados).
+- Destaque disparado: Reel map(parseInt) (22/12, terminal, 12:28): 89 de alcance, 112 views, 1 compartilhamento. O resto ficou entre 5 e 16.
+- Segunda vez que um Reel de pegadinha com resultado estranho no código vence (15/12 e 22/12): nas terças e sábados, prefira o gancho "olha o que isso retorna".
+- Melhor carrossel: IA com código de Express 4 (23/12, caderno, 22:43): 16 de alcance, 43 views. Situação concreta com IA continua indo melhor que opinião.
+- Dias com 2 posts (24, 25 e 26/12, publicados com 1 minuto de diferença) foram fracos: 5 a 12 de alcance cada. Um come o alcance do outro.
+- Opinião de carreira em Reel (24/12) fez 6 e 9: carreira rende mais em carrossel com história concreta.
+- Natal (25/12, 19:56) teve o pior alcance da semana (5 e 6): feriado, não é o conteúdo.
+- Zero salvamentos de novo: feche os carrosséis com algo que dê vontade de guardar (comando, checklist curto).
+- Continue tentando o Reel de teste primeiro; se der SEM_NARRACAO, rode de novo uma vez.
 
 ## Rodízio de temas (pelo dia da semana, horário de Brasília)
 - Segunda: arquitetura e design de sistemas
